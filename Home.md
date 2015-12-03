@@ -12,10 +12,10 @@ Less works with classes and is a lot easier to change a lot of stuff at the same
 
 
 To see the less in effect you have to compile it. On mac it goes like this:
-1. CD into the directory with the Less
-2. type this command into the terminal: `lessc creative.less creative.css`
-this will compile the less into a file called creative.css
-3. you can then drag the file from the less folder to the css folder and replace the file that is there
+*   CD into the directory with the Less
+*   type this command into the terminal: `lessc creative.less creative.css`
+*  this will compile the less into a file called creative.css
+*   you can then drag the file from the less folder to the css folder and replace the file that is there
 
 your website will then render the CSS and show you the changed brand colour.
 
